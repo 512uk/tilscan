@@ -36,3 +36,9 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 Open **Tilsco Scan** on the handheld. With Zebra DataWedge enabled, the app requests a `Tilscan` profile on launch to receive scans from the built-in scanner. Scan a barcode to start shopping, then tap **Finish & pay** to check out.
+
+## Pretend contactless checkout
+
+After any spot check, hold a compatible NFC tag or card near the handheld's NFC antenna while the payment screen is open. A beep and short vibration signal that the handheld detected the tap. You can move the card away as the four lights turn green. After 1.5 seconds of simulated authorisation, the scanner shows a green approval screen and then the receipt. You can also choose cash or return to the basket before tapping. Cash works with NFC off or on a handheld without NFC.
+
+Any compatible tag can trigger checkout. The app ignores the tag's contents and identifier, and never requests payment details or charges money. A phone or watch may not respond to a generic NFC reader. A simple NFC sticker works well for a homemade play card.
